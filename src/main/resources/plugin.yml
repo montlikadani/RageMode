@@ -1,6 +1,6 @@
 name: RageMode
 main: hu.montlikadani.ragemode.RageMode
-version: 1.1.5
+version: 1.1.6
 description: A Call of Duty inspired shooter minigame plugin
 api-version: 1.13
 folia-supported: true
